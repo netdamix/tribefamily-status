@@ -4,28 +4,31 @@ on:
     - cron: "0,5,10,15,20,25,30,35,40,45,50,55 * * * *"
   workflow_dispatch:
 permissions:
-  contents: write
-  issues: write
-  pull-requests: write
+  contents: read
 jobs:
   uptime:
     runs-on: ubuntu-latest
+    # Minimum needed: Upptime commits results (contents) and opens/closes
+    # incident issues (issues). No pull-request access is used.
+    permissions:
+      contents: write
+      issues: write
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # v3.6.0
       - name: Check response times
-        uses: upptime/uptime-monitor@master
+        uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5 (= master au 2026-12-04)
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
       - name: Remove old site directory
         run: rm -rf site
       - name: Generate status website
-        uses: upptime/uptime-monitor@master
+        uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5 (= master au 2026-12-04)
         with:
           command: site
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
       - name: Generate summary
-        uses: upptime/uptime-monitor@master
+        uses: upptime/uptime-monitor@74f0683383384927e064d76a5f21f340d6af36fc # v1.46.5 (= master au 2026-12-04)
         with:
           command: summary
         env:
@@ -45,7 +48,7 @@ jobs:
             echo "::warning::custom/global.css not found — using default Upptime theme"
           fi
       - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@4c82c7262fae7c69e985454e2c815482877cc12a # v3.9.3
         with:
           github_token: ${{ secrets.GH_PAT }}
           publish_dir: ./site/status-page/__sapper__/export
