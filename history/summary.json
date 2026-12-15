@@ -6,9 +6,9 @@
     "slug": "marketing",
     "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "99.45%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 4960,
     "timeDay": 666,
@@ -18,8 +18,7 @@
     "dailyMinutesDown": {
       "2026-06-11": 333,
       "2026-06-10": 85,
-      "2026-08-05": 93,
-      "2026-12-15": 8
+      "2026-08-05": 93
     }
   },
   {
@@ -51,9 +50,9 @@
     "slug": "api-backend",
     "status": "up",
     "uptime": "97.62%",
-    "uptimeDay": "98.57%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "98.78%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "97.62%",
     "time": 469,
     "timeDay": 464,
@@ -81,8 +80,7 @@
       "2026-09-24": 17,
       "2026-11-04": 19,
       "2026-11-10": 22,
-      "2026-12-14": 18,
-      "2026-12-15": 3
+      "2026-12-14": 18
     }
   },
   {
