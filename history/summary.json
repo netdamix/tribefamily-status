@@ -52,9 +52,9 @@
     "slug": "api-backend",
     "status": "up",
     "uptime": "97.62%",
-    "uptimeDay": "96.99%",
-    "uptimeWeek": "97.86%",
-    "uptimeMonth": "99.51%",
+    "uptimeDay": "97.21%",
+    "uptimeWeek": "97.90%",
+    "uptimeMonth": "99.52%",
     "uptimeYear": "97.62%",
     "time": 471,
     "timeDay": 440,
@@ -87,7 +87,7 @@
       "2026-12-16": 44,
       "2026-12-17": 17,
       "2026-12-18": 47,
-      "2026-12-20": 43
+      "2026-12-20": 40
     }
   },
   {
