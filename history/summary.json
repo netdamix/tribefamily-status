@@ -51,13 +51,13 @@
     "icon": "https://mytribefamily.com/favicon.ico",
     "slug": "api-backend",
     "status": "up",
-    "uptime": "97.60%",
-    "uptimeDay": "92.61%",
-    "uptimeWeek": "97.24%",
-    "uptimeMonth": "99.36%",
-    "uptimeYear": "97.60%",
+    "uptime": "97.61%",
+    "uptimeDay": "93.14%",
+    "uptimeWeek": "97.31%",
+    "uptimeMonth": "99.38%",
+    "uptimeYear": "97.61%",
     "time": 471,
-    "timeDay": 446,
+    "timeDay": 443,
     "timeWeek": 477,
     "timeMonth": 477,
     "timeYear": 471,
@@ -87,7 +87,7 @@
       "2026-12-16": 44,
       "2026-12-17": 17,
       "2026-12-18": 47,
-      "2026-12-20": 106
+      "2026-12-20": 98
     }
   },
   {
