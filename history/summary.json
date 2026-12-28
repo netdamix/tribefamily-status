@@ -50,14 +50,14 @@
     "url": "https://api.mytribefamily.com/api/v1/health",
     "icon": "https://mytribefamily.com/favicon.ico",
     "slug": "api-backend",
-    "status": "up",
+    "status": "down",
     "uptime": "97.60%",
-    "uptimeDay": "97.80%",
-    "uptimeWeek": "97.71%",
+    "uptimeDay": "97.79%",
+    "uptimeWeek": "97.70%",
     "uptimeMonth": "98.75%",
     "uptimeYear": "97.60%",
     "time": 479,
-    "timeDay": 855,
+    "timeDay": 891,
     "timeWeek": 519,
     "timeMonth": 496,
     "timeYear": 479,
@@ -94,7 +94,8 @@
       "2026-12-24": 16,
       "2026-12-25": 26,
       "2026-12-26": 47,
-      "2026-12-27": 59
+      "2026-12-27": 59,
+      "2026-12-28": 0
     }
   },
   {
