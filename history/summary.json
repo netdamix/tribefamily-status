@@ -50,7 +50,7 @@
     "url": "https://api.mytribefamily.com/api/v1/health",
     "icon": "https://mytribefamily.com/favicon.ico",
     "slug": "api-backend",
-    "status": "up",
+    "status": "down",
     "uptime": "97.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "98.38%",
@@ -58,7 +58,7 @@
     "uptimeYear": "97.61%",
     "time": 482,
     "timeDay": 633,
-    "timeWeek": 560,
+    "timeWeek": 562,
     "timeMonth": 503,
     "timeYear": 482,
     "dailyMinutesDown": {
